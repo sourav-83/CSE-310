@@ -1,0 +1,60 @@
+=====================================================
+ input1.txt 
+=====================================================
+Parsing completed. Errors: 0
+
+----- log.txt vs sample_io/log1.txt -----
+(no differences)
+
+----- error.txt vs sample_io/error1.txt -----
+(no differences)
+
+
+=====================================================
+ input2.txt 
+=====================================================
+Parsing completed. Errors: 7
+
+----- log.txt vs sample_io/log2.txt -----
+(no differences)
+
+----- error.txt vs sample_io/error2.txt -----
+(no differences)
+
+
+=====================================================
+ input3.txt 
+=====================================================
+Parsing completed. Errors: 0
+
+----- log.txt vs sample_io/log3.txt -----
+(no differences)
+
+----- error.txt vs sample_io/error3.txt -----
+(no differences)
+
+
+=====================================================
+ input4.txt 
+=====================================================
+Parsing completed. Errors: 20
+
+----- log.txt vs sample_io/log4.txt -----
+(no differences)
+
+----- error.txt vs sample_io/error4.txt -----
+(no differences)
+
+
+=====================================================
+ input5.txt 
+=====================================================
+Parsing completed. Errors: 6
+
+----- log.txt vs sample_io/log5.txt -----
+(no differences)
+
+----- error.txt vs sample_io/error5.txt -----
+(no differences)
+
+

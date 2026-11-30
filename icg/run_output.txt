@@ -1,0 +1,4 @@
+line 3:11 no viable alternative at input 'intvar(int-'
+line 9:11 missing ';' at '6'
+line 11:1 missing ';' at 'x'
+Parsing completed. Errors: 6

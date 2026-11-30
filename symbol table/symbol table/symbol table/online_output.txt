@@ -1,0 +1,30 @@
+	ScopeTable# 1 created
+Cmd 1: S
+	ScopeTable# 2 created
+Cmd 2: E
+	ScopeTable# 1.1 removed
+Cmd 3: S
+	ScopeTable# 3 created
+Cmd 4: I a int
+	Inserted in ScopeTable# 1.2 at position 2, 1
+Cmd 5: S
+	ScopeTable# 4 created
+Cmd 6: I a char
+	Inserted in ScopeTable# 1.2.1 at position 2, 1
+Cmd 7: M
+Merge failed: 'a' already exists in parent ScopeTable
+Cmd 8: D a
+	Deleted 'a' from ScopeTable# 1.2.1 at position 2, 1
+Cmd 9: I b float
+	Inserted in ScopeTable# 1.2.1 at position 3, 1
+Cmd 10: M
+ScopeTable# 1.2.1 merged with ScopeTable# 1.2
+	ScopeTable# 1.2.1 removed
+Cmd 11: P C
+	ScopeTable# 1.2
+	1--> 
+	2--> <a,int> 
+	3--> <b,float> 
+Cmd 12: Q
+	ScopeTable# 1.2 removed
+	ScopeTable# 1 removed
